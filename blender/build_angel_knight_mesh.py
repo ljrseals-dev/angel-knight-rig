@@ -201,11 +201,11 @@ def build():
         cylinder_between("Tabard_Trim", (s*0.16,-0.15,1.0), (s*0.16,-0.15,0.4), 0.009, GOLD_LIGHT, 8)
 
     # Sword silhouette: blade, central fuller, crossguard, grip and pommel.
-    cylinder_between("Sword_Grip", (0.59,-0.02,1.01), (0.59,-0.02,0.80), 0.022, DARK, 12)
-    cylinder_between("Sword_Guard", (0.47,-0.02,0.82), (0.71,-0.02,0.82), 0.018, GOLD_LIGHT, 12)
-    cylinder_between("Sword_Blade", (0.59,-0.02,0.82), (0.59,-0.02,0.27), 0.035, SILVER, 8, 0.002)
-    cylinder_between("Sword_Fuller", (0.59,-0.059,0.76), (0.59,-0.059,0.36), 0.006, GLOW, 8, 0.001)
-    sphere("Sword_Pommel", (0.59,-0.02,1.025), (0.035,0.03,0.035), GOLD_LIGHT)
+    cylinder_between("Sword_Grip", (-0.59,-0.02,1.01), (-0.59,-0.02,0.80), 0.022, DARK, 12)
+    cylinder_between("Sword_Guard", (-0.71,-0.02,0.82), (-0.47,-0.02,0.82), 0.018, GOLD_LIGHT, 12)
+    cylinder_between("Sword_Blade", (-0.59,-0.02,0.82), (-0.59,-0.02,0.27), 0.035, SILVER, 8, 0.002)
+    cylinder_between("Sword_Fuller", (-0.59,-0.059,0.76), (-0.59,-0.059,0.36), 0.006, GLOW, 8, 0.001)
+    sphere("Sword_Pommel", (-0.59,-0.02,1.025), (0.035,0.03,0.035), GOLD_LIGHT)
 
     # Join all generated mesh islands into one skin target named exactly Knight.
     bpy.ops.object.select_all(action="DESELECT")
